@@ -2,14 +2,14 @@
 
 on:
   schedule:
-    # GitHub Actions uses UTC. 22:00 UTC is 06:00 in Asia/Shanghai.
-    - cron: "0 22 * * *"
+    # GitHub Actions uses UTC. 22:00 UTC is 06:00 in Asia/Shanghai. 上海时间 = UTC+8
+    - cron: "22 1 * * *"
   workflow_dispatch:
 
 jobs:
   checkin:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 30
 
     steps:
       - name: Checkout
