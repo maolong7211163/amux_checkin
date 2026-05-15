@@ -1,4 +1,4 @@
-name: AMUX Check-in
+﻿name: AMUX Check-in
 
 on:
   schedule:
@@ -23,6 +23,9 @@ jobs:
       - name: Run AMUX check-in
         run: npm run checkin:amux
         env:
+          AMUX_ACCOUNTS_JSON: ${{ secrets.AMUX_ACCOUNTS_JSON }}
+          AMUX_DELAY_MIN_MS: ${{ secrets.AMUX_DELAY_MIN_MS }}
+          AMUX_DELAY_MAX_MS: ${{ secrets.AMUX_DELAY_MAX_MS }}
           AMUX_ACCESS_TOKEN: ${{ secrets.AMUX_ACCESS_TOKEN }}
           AMUX_COOKIE: ${{ secrets.AMUX_COOKIE }}
           AMUX_USER_ID: ${{ secrets.AMUX_USER_ID }}

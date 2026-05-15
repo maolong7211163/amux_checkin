@@ -1,0 +1,5 @@
+# Local secrets / account config
+.env
+.env.*
+accounts.json
+accounts.*.json
